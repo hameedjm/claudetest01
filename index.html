@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>سي بريز | SEA BREEZE – مطعم المأكولات البحرية في الدمام</title>
+  <meta name="description" content="مطعم سي بريز للمأكولات البحرية – الراكة الشمالية، الدمام. روبيان، أسماك، مجبوس وصواني بحرية. محلي، سفري وتوصيل. اطلب الآن عبر واتساب." />
+  <meta property="og:title" content="SEA BREEZE – مطعم المأكولات البحرية" />
+  <meta property="og:description" content="طعم البحر في الدمام – اطلب الآن" />
+  <meta property="og:image" content="assets/img/grilled-shrimp.jpg" />
+  <meta name="theme-color" content="#06121f" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦐</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== الشريط العلوي ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="brand">
+        <span class="brand__en">SEA BREEZE</span>
+        <span class="brand__ar">للمأكولات البحرية</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#menu">المنيو</a>
+        <a href="#gallery">الصور</a>
+        <a href="#hours">أوقات العمل</a>
+        <a href="#location">الموقع</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="cart-btn" id="cartBtn" aria-label="السلة">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5.2 4l.4 2H21l-2.2 8.4a2 2 0 0 1-1.9 1.6H8.1a2 2 0 0 1-2-1.6L3.4 2H1V0h3.9l.3 2"/></svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== الواجهة ===== -->
+  <section class="hero" id="top">
+    <div class="hero__bg"></div>
+    <div class="container hero__content">
+      <span class="status-pill" id="statusPill"><span class="dot"></span><span id="statusText">...</span></span>
+      <p class="hero__script">A Taste of the Ocean</p>
+      <h1>طعم البحر<br /><span>على طاولتك</span></h1>
+      <p class="hero__lead">أطباق بحرية طازجة كل يوم – روبيان، أسماك، مجبوس وصواني عائلية، بنكهات أصيلة وتجربة لا تُنسى في قلب الدمام.</p>
+      <div class="hero__cta">
+        <a href="#menu" class="btn btn--gold">اطلب الآن</a>
+        <a href="tel:+966503409410" class="btn btn--ghost">📞 050 340 9410</a>
+      </div>
+      <ul class="hero__facts">
+        <li><strong>⭐ 4.9</strong><span>تقييم قوقل (303)</span></li>
+        <li><strong>🛵 30 د</strong><span>توصيل حتى 3 كم</span></li>
+        <li><strong>🍽️</strong><span>محلي · سفري · توصيل</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== مميزات ===== -->
+  <section class="features container">
+    <div class="feature"><span>🐟</span><h3>صيد طازج يومياً</h3><p>نختار أجود الأسماك والروبيان كل يوم.</p></div>
+    <div class="feature"><span>👨‍🍳</span><h3>مطبخ مفتوح</h3><p>شاهد طبقك يُحضّر أمامك بعناية.</p></div>
+    <div class="feature"><span>🛵</span><h3>توصيل سريع</h3><p>خلال 30 دقيقة لمسافة 3 كم.</p></div>
+    <div class="feature"><span>👨‍👩‍👧‍👦</span><h3>جلسات عائلية</h3><p>أجواء راقية ومريحة للعائلة.</p></div>
+  </section>
+
+  <!-- ===== المنيو ===== -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Our Menu</p>
+        <h2>المنيو</h2>
+        <p class="section__sub">اختر أطباقك وأضفها للسلة، وأرسل طلبك مباشرة على الواتساب.</p>
+      </div>
+      <div class="menu-tools">
+        <div class="tabs" id="tabs"></div>
+        <input type="search" id="search" class="search" placeholder="🔍 ابحث عن طبق..." />
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== شريط عرض ===== -->
+  <section class="promo">
+    <div class="container promo__inner">
+      <div>
+        <h3>🛵 التوصيل متاح لمسافة 3 كم</h3>
+        <p>يوصلك خلال 30 دقيقة – الحد الأدنى للطلب 50 ر.س</p>
+      </div>
+      <div class="promo__btns">
+        <a href="#menu" class="btn btn--dark">ابدأ طلبك</a>
+        <a id="hsLink" target="_blank" rel="noopener" class="btn btn--outline-dark">اطلب من هنقرستيشن</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== معرض الصور ===== -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Gallery</p>
+        <h2>من مطبخنا</h2>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <figure class="g-wide"><img src="assets/img/tower-platter.jpg" alt="برج المأكولات البحرية" loading="lazy" /></figure>
+        <figure><img src="assets/img/grilled-shrimp.jpg" alt="روبيان مشوي" loading="lazy" /></figure>
+        <figure><img src="assets/img/seabream-grill.jpg" alt="دنيس مشوي" loading="lazy" /></figure>
+        <figure class="g-tall"><img src="assets/img/front.jpg" alt="واجهة المطعم" loading="lazy" /></figure>
+        <figure><img src="assets/img/mixed-platter.jpg" alt="طبق مشكل" loading="lazy" /></figure>
+        <figure><img src="assets/img/table-spread.jpg" alt="سفرة سي بريز" loading="lazy" /></figure>
+        <figure class="g-wide"><img src="assets/img/open-kitchen.jpg" alt="المطبخ المفتوح" loading="lazy" /></figure>
+        <figure><img src="assets/img/fish-rice.jpg" alt="سمك مع رز" loading="lazy" /></figure>
+        <figure><img src="assets/img/seafood-soup.jpg" alt="شوربة سي فود" loading="lazy" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== انستقرام ===== -->
+  <section class="section section--dark" id="instagram">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">@seabreeze.resto</p>
+        <h2>تابعنا على انستقرام</h2>
+      </div>
+      <div class="ig-strip" id="igStrip"></div>
+      <div class="center"><a class="btn btn--gold" target="_blank" rel="noopener" data-social="instagram">تابع @seabreeze.resto</a></div>
+    </div>
+  </section>
+
+  <!-- ===== أوقات العمل + التواصل ===== -->
+  <section class="section" id="hours">
+    <div class="container two-col">
+      <div class="card">
+        <h2 class="card__title">🕛 أوقات العمل</h2>
+        <ul class="hours" id="hoursList"></ul>
+        <p class="note">يومياً من 12:00 ظهراً حتى 1:00 بعد منتصف الليل</p>
+      </div>
+      <div class="card" id="contact">
+        <h2 class="card__title">📞 تواصل معنا</h2>
+        <div class="contact-list">
+          <a href="tel:+966503409410" class="contact-item"><span class="ci-icon">📞</span><div><strong>اتصال</strong><span dir="ltr">050 340 9410</span></div></a>
+          <a href="https://wa.me/966503409410" target="_blank" rel="noopener" class="contact-item"><span class="ci-icon wa">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></span><div><strong>واتساب</strong><span dir="ltr">+966 50 340 9410</span></div></a>
+          <a target="_blank" rel="noopener" data-social="instagram" class="contact-item"><span class="ci-icon ig">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7c-.1-1.6-.4-3-1.6-4.2C19.1 1.6 17.6 1.3 16 1.2 14.4 1.1 9.6 1.1 8 1.2c-1.6.1-3 .4-4.2 1.6C2.6 4 2.3 5.4 2.2 7 2.1 8.6 2.1 13.4 2.2 15c.1 1.6.4 3 1.6 4.2 1.2 1.2 2.6 1.5 4.2 1.6 1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2.1-1.6.1-6.4 0-8Zm-2.1 10.8a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 4.6C7.9 4.1 10.9 4.2 12.3 4.2s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7Z"/></svg></span><div><strong>انستقرام</strong><span dir="ltr">@seabreeze.resto</span></div></a>
+          <a target="_blank" rel="noopener" data-social="facebook" class="contact-item"><span class="ci-icon fb">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M14 8V6c0-.9.6-1 1-1h2.5V1.1L14.1 1C10.4 1 9.6 3.8 9.6 5.5V8H7v4h2.6v11H14V12h3.3l.4-4Z"/></svg></span><div><strong>فيسبوك</strong><span>Sea Breeze Restaurant Dammam</span></div></a>
+          <a target="_blank" rel="noopener" data-social="hungerstation" class="contact-item"><span class="ci-icon hs">🛵</span><div><strong>هنقرستيشن</strong><span>اطلب عبر التطبيق</span></div></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== الموقع ===== -->
+  <section class="section section--tint" id="location">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Find Us</p>
+        <h2>موقعنا</h2>
+        <p class="section__sub">📍 الراكة الشمالية، الدمام 34427 – المملكة العربية السعودية</p>
+      </div>
+      <div class="map-wrap">
+        <iframe title="خريطة موقع سي بريز" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=26.3613182,50.1939037&hl=ar&z=16&output=embed"></iframe>
+        <div class="map-card">
+          <h3>SEA BREEZE</h3>
+          <p>الراكة الشمالية، الدمام</p>
+          <a class="btn btn--gold" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=26.3613182,50.1939037">🧭 الاتجاهات</a>
+          <a class="btn btn--ghost-dark" target="_blank" rel="noopener" href="https://maps.app.goo.gl/HwCniMynE7qEe9C29">فتح في قوقل ماب</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="brand brand--footer"><span class="brand__en">SEA BREEZE</span><span class="brand__ar">للمأكولات البحرية</span></div>
+        <p>Where the ocean meets your plate 🌊</p>
+      </div>
+      <div class="footer__social">
+        <a target="_blank" rel="noopener" data-social="instagram">Instagram</a>
+        <a target="_blank" rel="noopener" data-social="facebook">Facebook</a>
+        <a href="https://wa.me/966503409410" target="_blank" rel="noopener">WhatsApp</a>
+        <a target="_blank" rel="noopener" data-social="hungerstation">HungerStation</a>
+      </div>
+      <p class="footer__copy">© <span id="year"></span> SEA BREEZE Seafood Restaurant – الدمام</p>
+    </div>
+  </footer>
+
+  <!-- زر واتساب عائم -->
+  <a class="wa-float" href="https://wa.me/966503409410" target="_blank" rel="noopener" aria-label="واتساب">
+    <svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+  </a>
+
+  <!-- شريط السلة السفلي للجوال -->
+  <button class="cart-bar" id="cartBar"><span>🛒 <b id="cartBarCount">0</b> أصناف</span><span>عرض السلة · <b id="cartBarTotal">0</b> ر.س</span></button>
+
+  <!-- ===== السلة وتجهيز الطلب ===== -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="سلة الطلب">
+    <div class="drawer__head">
+      <h3>🛒 طلبك</h3>
+      <button class="icon-btn" id="closeDrawer" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="drawer__body">
+      <div id="cartItems" class="cart-items"></div>
+      <div id="cartEmpty" class="cart-empty">السلة فاضية 🦐<br /><small>أضف أطباقك من المنيو</small></div>
+
+      <form id="orderForm" class="order-form" novalidate>
+        <h4>تفاصيل الطلب</h4>
+        <div class="seg" id="orderType">
+          <label><input type="radio" name="type" value="delivery" checked /><span>🛵 توصيل</span></label>
+          <label><input type="radio" name="type" value="pickup" /><span>🥡 استلام</span></label>
+          <label><input type="radio" name="type" value="dinein" /><span>🍽️ محلي</span></label>
+        </div>
+        <label class="field"><span>الاسم *</span><input name="name" required placeholder="اسمك" /></label>
+        <label class="field"><span>رقم الجوال *</span><input name="phone" required inputmode="tel" placeholder="05xxxxxxxx" /></label>
+        <label class="field" data-show="delivery"><span>العنوان / الحي *</span><input name="address" placeholder="الحي، الشارع، رقم المبنى" /></label>
+        <label class="field" data-show="dinein"><span>عدد الأشخاص</span><input name="guests" type="number" min="1" value="2" /></label>
+        <label class="field" data-show="pickup dinein"><span>وقت الوصول</span><input name="time" type="time" /></label>
+        <label class="field"><span>ملاحظات</span><textarea name="notes" rows="2" placeholder="مثال: بدون بصل، حار..."></textarea></label>
+        <label class="field"><span>طريقة الدفع</span>
+          <select name="pay"><option>كاش عند الاستلام</option><option>شبكة / مدى</option></select>
+        </label>
+      </form>
+    </div>
+    <div class="drawer__foot">
+      <div class="totals">
+        <div><span>المجموع</span><b><span id="subtotal">0</span> ر.س</b></div>
+        <p class="min-warn" id="minWarn"></p>
+      </div>
+      <button class="btn btn--wa btn--block" id="sendOrder">إرسال الطلب على واتساب</button>
+      <button class="link-btn" id="clearCart">تفريغ السلة</button>
+    </div>
+  </aside>
+
+  <!-- عارض الصور -->
+  <div class="lightbox" id="lightbox"><button class="icon-btn" aria-label="إغلاق">✕</button><img alt="" /></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="assets/js/menu-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

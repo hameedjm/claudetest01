@@ -1,0 +1,63 @@
+{
+  "name": "my-skills",
+  "owner": {
+    "name": "hameedjm"
+  },
+  "plugins": [
+    {
+      "name": "design",
+      "source": "./skills/design",
+      "description": "Accelerate design workflows — critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs."
+    },
+    {
+      "name": "equity-research",
+      "source": "./skills/equity-research",
+      "description": "Equity research tools: earnings analysis, initiating coverage reports, and research workflows"
+    },
+    {
+      "name": "ffmpeg-llm",
+      "source": "./skills/ffmpeg-llm",
+      "description": "Helps Claude Code generate accurate, efficient FFmpeg commands from natural-language descriptions."
+    },
+    {
+      "name": "frontend-design",
+      "source": "./skills/frontend-design",
+      "description": "Frontend design skill for UI/UX implementation"
+    },
+    {
+      "name": "geoai",
+      "source": "./skills/geoai",
+      "description": "18 Agent Skills covering the full geospatial data science lifecycle: data engineering, remote sensing, Earth Engine, deep learning, spatial statistics, geostatistics, terrain, networks, LiDAR, trajectories, change detection, MCDA, PostGIS, cartography, and guarded ArcGIS Pro automation."
+    },
+    {
+      "name": "prompt-design",
+      "source": "./skills/prompt-design",
+      "description": "Design, revise, evaluate and debug prompt artifacts - system prompts, agent and skill definitions, rule files, tool contracts, graders - for any model. Asks for the target model, delivery context and objective when they are missing, and repairs failing prompts from their actual outputs."
+    },
+    {
+      "name": "reanimate",
+      "source": "./skills/reanimate",
+      "description": "Clone a section, widget, page or animation from a reference (live site URL, screen recording, mp4/mov/webm, gif, Lottie file) frame by frame into the user's codebase, then record and verify the clone against the reference until timing, easing and layout match. Use when the user wants to clone, copy,"
+    },
+    {
+      "name": "remotion",
+      "source": "./skills/remotion",
+      "description": "Remotion video creation skills — best practices, animations, audio, captions, 3D, and more for building programmatic videos with React."
+    },
+    {
+      "name": "superpowers",
+      "source": "./skills/superpowers",
+      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques"
+    },
+    {
+      "name": "telegram",
+      "source": "./skills/telegram",
+      "description": "Telegram channel for Claude Code — messaging bridge with built-in access control. Manage pairing, allowlists, and policy via /telegram:access."
+    },
+    {
+      "name": "watch-video",
+      "source": "./skills/watch-video",
+      "description": "Make Claude watch any video. Local file, public URL (yt-dlp), or Jira attachment (fully automated). Extracts keyframes with ffmpeg, transcribes with local faster-whisper or hosted Groq/OpenAI Whisper, and produces a paste-ready evidence-bundle Markdown report."
+    }
+  ]
+}

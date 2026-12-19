@@ -30,6 +30,11 @@
       "description": "18 Agent Skills covering the full geospatial data science lifecycle: data engineering, remote sensing, Earth Engine, deep learning, spatial statistics, geostatistics, terrain, networks, LiDAR, trajectories, change detection, MCDA, PostGIS, cartography, and guarded ArcGIS Pro automation."
     },
     {
+      "name": "marketing",
+      "source": "./skills/marketing",
+      "description": "53 marketing skills (SEO, ads, CRO, copywriting, email, pricing, launch, social, analytics, competitor research and more) from coreyhaines31/marketingskills (MIT)."
+    },
+    {
       "name": "prompt-design",
       "source": "./skills/prompt-design",
       "description": "Design, revise, evaluate and debug prompt artifacts - system prompts, agent and skill definitions, rule files, tool contracts, graders - for any model. Asks for the target model, delivery context and objective when they are missing, and repairs failing prompts from their actual outputs."
